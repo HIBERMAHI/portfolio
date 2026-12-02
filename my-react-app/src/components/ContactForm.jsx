@@ -19,13 +19,19 @@ function ContactForm() {
     };
 
     try {
-      const response = await fetch("http://localhost:5001/api/contact", {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
+      const response = await fetch(
+        "https://portfolio-backend-6hfo.onrender.com/api/contact",
+        {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+          },
+          body: JSON.stringify(contactData),
         },
-        body: JSON.stringify(contactData),
-      });
+      );
+      if (!response.ok) {
+        throw new Error("Failed to send message");
+      }
 
       const data = await response.json();
 
@@ -46,7 +52,7 @@ function ContactForm() {
 
   return (
     <form className="contact-form" onSubmit={handleSubmit}>
-      <h2 className="heading" >Send Message</h2>
+      <h2 className="heading">Send Message</h2>
       <input
         type="text"
         placeholder="Your Name"
