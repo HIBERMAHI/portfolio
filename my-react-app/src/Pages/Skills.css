@@ -1,0 +1,397 @@
+/* =========================================
+   SKILLS SECTION
+========================================= */
+
+.skills-section {
+  width: 100%;
+  padding: 80px 40px 75px;
+  background: #535252;
+  box-sizing: border-box;
+  scroll-margin-top: 80px;
+}
+
+.skills-container {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.skills-section .section-heading {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 0 0 18px;
+}
+
+.skills-section .section-heading span {
+  color: #800020;
+  font-size: 0.82rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.skills-section .section-heading h2 {
+  margin: 0;
+
+  color: #ece5e5;
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  font-size: 2.55rem;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.8px;
+}
+
+
+/* =========================================
+   INTRODUCTION
+========================================= */
+
+.skills-intro {
+  max-width: 700px;
+
+  margin: 0 0 42px;
+
+  color: #e6b4b4;
+
+  font-family:
+    "Trebuchet MS",
+    Arial,
+    sans-serif;
+
+  font-size: 1.05rem;
+  font-weight: 400;
+  line-height: 1.75;
+  letter-spacing: 0.1px;
+}
+
+
+/* =========================================
+   SKILLS GRID
+========================================= */
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+
+/* =========================================
+   SKILL CARD
+========================================= */
+
+.skill-card {
+  position: relative;
+
+  padding: 30px;
+
+  border: none;
+  border-radius: 14px;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 8px 25px rgba(0, 0, 0, 0.06);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+
+/* =========================================
+   INDIVIDUAL CARD COLORS
+========================================= */
+
+/* Frontend */
+.skill-card:nth-child(1) {
+  background: #f7e8ed;
+}
+
+/* Backend */
+.skill-card:nth-child(2) {
+  background: #e8eef8;
+}
+
+/* Database */
+.skill-card:nth-child(3) {
+  background: #e7f2ec;
+}
+
+/* Tools */
+.skill-card:nth-child(4) {
+  background: #f5eddf;
+}
+
+
+.skill-card:hover {
+  transform: translateY(-7px);
+
+  box-shadow:
+    0 18px 35px rgba(0, 0, 0, 0.11);
+}
+
+
+/* =========================================
+   SKILL NUMBER
+========================================= */
+
+.skill-number {
+  display: inline-block;
+
+  margin-bottom: 20px;
+  padding: 5px 9px;
+
+  border-radius: 20px;
+
+  background: #800020;
+  color: #ffffff;
+
+  font-family:
+    "Trebuchet MS",
+    Arial,
+    sans-serif;
+
+  font-size: 0.7rem;
+  font-weight: 800;
+
+  letter-spacing: 0.8px;
+}
+
+
+/* =========================================
+   SKILL TITLE
+========================================= */
+
+.skill-card h3 {
+  margin: 0 0 14px;
+
+  color: #171717;
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  font-size: 1.65rem;
+  font-weight: 700;
+
+  line-height: 1.25;
+  letter-spacing: -0.4px;
+}
+
+
+/* =========================================
+   DESCRIPTION
+========================================= */
+
+.skill-card p {
+  max-width: 520px;
+
+  margin: 0 0 25px;
+
+  color: #292929;
+
+  font-family:
+    "Trebuchet MS",
+    Arial,
+    sans-serif;
+
+  font-size: 1rem;
+  font-weight: 400;
+
+  line-height: 1.75;
+  letter-spacing: 0.05px;
+}
+
+
+/* =========================================
+   TECHNOLOGY LIST
+========================================= */
+
+.skill-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+
+/* Technology tags */
+
+.skill-list span {
+  padding: 8px 13px;
+
+  border: none;
+  border-radius: 20px;
+
+  background: rgba(255, 255, 255, 0.8);
+
+  color: #4d1a2d;
+
+  font-family:
+    "Trebuchet MS",
+    Arial,
+    sans-serif;
+
+  font-size: 0.78rem;
+  font-weight: 700;
+
+  line-height: 1.2;
+
+  box-shadow:
+    0 2px 6px rgba(0, 0, 0, 0.05);
+
+  transition:
+    background 0.25s ease,
+    color 0.25s ease,
+    transform 0.25s ease;
+}
+
+
+.skill-list span:hover {
+  background: #800020;
+  color: #ffffff;
+
+  transform: translateY(-3px);
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 800px) {
+
+  .skills-section {
+    padding: 70px 30px 60px;
+  }
+
+  .skills-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .skill-card {
+    padding: 28px;
+  }
+
+  .skill-card h3 {
+    font-size: 1.5rem;
+  }
+
+  .skill-card p {
+    font-size: 0.97rem;
+  }
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+  .skills-section {
+    padding: 60px 25px 50px;
+  }
+
+  .skills-section .section-heading {
+    gap: 10px;
+    margin-bottom: 15px;
+  }
+
+  .skills-section .section-heading span {
+    font-size: 0.7rem;
+  }
+
+  .skills-section .section-heading h2 {
+    font-size: 2rem;
+  }
+
+  .skills-intro {
+    margin-bottom: 32px;
+    font-size: 0.95rem;
+    line-height: 1.7;
+  }
+
+  .skills-grid {
+    gap: 15px;
+  }
+
+  .skill-card {
+    padding: 25px;
+    border-radius: 12px;
+  }
+
+  .skill-number {
+    margin-bottom: 17px;
+    font-size: 0.66rem;
+  }
+
+  .skill-card h3 {
+    margin-bottom: 11px;
+    font-size: 1.4rem;
+  }
+
+  .skill-card p {
+    font-size: 0.92rem;
+    line-height: 1.7;
+    margin-bottom: 20px;
+  }
+
+  .skill-list {
+    gap: 7px;
+  }
+
+  .skill-list span {
+    padding: 7px 11px;
+    font-size: 0.72rem;
+  }
+}
+
+
+/* =========================================
+   SMALL PHONES
+========================================= */
+
+@media (max-width: 400px) {
+
+  .skills-section {
+    padding: 55px 20px 45px;
+  }
+
+  .skills-section .section-heading h2 {
+    font-size: 1.8rem;
+  }
+
+  .skills-intro {
+    font-size: 0.91rem;
+  }
+
+  .skill-card {
+    padding: 22px;
+  }
+
+  .skill-card h3 {
+    font-size: 1.3rem;
+  }
+
+  .skill-card p {
+    font-size: 0.88rem;
+  }
+
+  .skill-list span {
+    font-size: 0.69rem;
+  }
+}

@@ -1,0 +1,188 @@
+.hero {
+  min-height: calc(100vh - 80px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 80px;
+  max-width: 1200px;
+  margin: 0 auto;
+
+  padding: 90px 40px 60px;
+  box-sizing: border-box;
+}
+
+/* =========================
+   LEFT SIDE
+========================= */
+
+.hero-content {
+  flex: 1;
+  max-width: 680px;
+}
+
+.hero-intro {
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+  font-weight: 500;
+  letter-spacing: 1px;
+}
+
+.hero h1 {
+  font-size: clamp(1.5rem, 4vw, 3.5rem);
+  line-height: 1;
+  margin: 0;
+  font-weight: 800;
+  letter-spacing: -3px;
+}
+
+.hero h1 span {
+  display: block;
+}
+
+.hero h2 {
+  margin-top: 25px;
+  font-size: clamp(1.3rem, 2.5vw, 2rem);
+  font-weight: 500;
+}
+
+.hero-description {
+  max-width: 600px;
+  margin-top: 25px;
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+.hero-description {
+  color: #3a1226;
+}
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+  margin-top: 35px;
+}
+
+.btn-primary,
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 13px 25px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background: #800020;
+  color: white;
+}
+
+.btn-primary:hover {
+  transform: translateY(-3px);
+  background: #650019;
+}
+
+.btn-secondary {
+  border: 1px solid #800020;
+  color: #800020;
+  background: transparent;
+}
+
+.btn-secondary:hover {
+  transform: translateY(-3px);
+  background: #800020;
+  color: white;
+}
+
+/* =========================
+   IMAGE
+========================= */
+
+.hero-image {
+  flex: 0 0 350px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.image-frame {
+  width: 320px;
+  height: 400px;
+}
+
+.image-frame img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 900px) {
+  .hero {
+    gap: 40px;
+    padding: 50px 30px;
+  }
+
+  .hero-image {
+    flex: 0 0 280px;
+  }
+
+  .image-frame {
+    width: 260px;
+    height: 330px;
+  }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 700px) {
+  .hero {
+    min-height: auto;
+    flex-direction: column-reverse;
+    text-align: center;
+    padding: 50px 25px;
+    gap: 50px;
+  }
+
+  .hero-content {
+    max-width: 100%;
+  }
+
+  .hero h1 {
+    font-size: 3.2rem;
+    letter-spacing: -2px;
+  }
+
+  .hero h2 {
+    font-size: 1.4rem;
+  }
+
+  .hero-description {
+    font-size: 1rem;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .hero-image {
+    flex: none;
+  }
+
+  .image-frame {
+    width: 230px;
+    height: 290px;
+  }
+}
